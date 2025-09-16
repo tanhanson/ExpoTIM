@@ -4,22 +4,14 @@
 
 /* Polices */
 :root {
-    --montserrat-subtile {
-    font-family: "Montserrat", sans-serif;
-    font-optical-sizing: auto;
-    font-weight: bold;
-    font-style: normal;
-    }
-
-    --sixtyfour-title {
-    font-family: "Sixtyfour", sans-serif;
-    font-optical-sizing: auto;
-    font-weight: 400;
-    font-style: normal;
-    font-variation-settings:
-        "BLED" 0,
-        "SCAN" 0;
-    }
+    --sixtyfour-logo: "Sixtyfour", sans-serif;
+    --silkscreen-galerie: "Silkscreen", sans-serif;
+    --montserrat-titre-onglet: "Montserrat", sans-serif;
+    --work-sans-sousnav-titreproj: "Work Sans", sans-serif;
+    --tourney-titre: "Tourney", sans-serif;
+    --open-sans-desc: "Open Sans", sans-serif;
+    --michroma-apropos-titre: "Michroma", sans-serif;
+    --jura-apropos-desc: "Jura", sans-serif;
 }
 
 /* Couleurs globales */
@@ -83,6 +75,41 @@
 # Styles généraux #
 ******************/
 
-body {}
+header {
+    background-color: var(--header-background);
+    color: var(--light-text-color);
+}
+
+nav #searchbar {
+    background-color: var(--searchbar-background);
+}
+
+nav #searchbar .icon {
+    color: var(--searchbar-icon);
+}
+
+footer {
+    background-color: var(--footer-background);
+    color: var(--light-text-color);
+}
+
+body {
+    color: var(--dark-text-color);
+}
 
 a {}
+
+/******** format mobile ********/
+@media screen and (max-width: 767px) {
+    
+}
+
+/******** format tablette ********/
+@media screen and (min-width: 768px) {
+    
+}
+
+/******** format desktop ********/
+@media screen and (min-width: 992px) {
+    
+}
