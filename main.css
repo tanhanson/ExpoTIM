@@ -6,26 +6,25 @@
 :root {
     --sixtyfour-logo: "Sixtyfour", sans-serif;
     --silkscreen-galerie: "Silkscreen", sans-serif;
-    --montserrat-titre-onglet: "Montserrat", sans-serif;
-    --work-sans-sousnav-titreproj: "Work Sans", sans-serif;
-    --tourney-titre: "Tourney", sans-serif;
-    --open-sans-desc: "Open Sans", sans-serif;
+    --montserrat-titre: "Montserrat", sans-serif;
+    --work-sans-sousnav-titreproj-desc: "Work Sans", sans-serif;
+    --tourney-galerie-titre: "Tourney", sans-serif;
     --michroma-apropos-titre: "Michroma", sans-serif;
     --jura-apropos-desc: "Jura", sans-serif;
 }
 
 /* Couleurs globales */
 :root {
-    --dark-text-color: #000000;
-    --light-text-color: #FFFFFF;  
+    --general-dark-text-color: #000000;
+    --general-light-text-color: #FFFFFF;  
 
-    --dark-main-color: #090B7F;
-    --main-color: #0C4CA1;
-    --light-main-color: #69A3EB;
-    --accent-color: #499BC8;
+    --general-dark-main-color: #090B7F;
+    --general-main-color: #0C4CA1;
+    --general-light-main-color: #69A3EB;
+    --general-accent-color: #499BC8;
 
-    --background-color: #C1F5FF;
-    --background-detail-color: #A1D8E3;
+    --general-background-color: #C1F5FF;
+    --general-background-detail-color: #A1D8E3;
 }
 
 /* Couleurs header */
@@ -80,24 +79,52 @@ header {
     color: var(--light-text-color);
 }
 
-nav #searchbar {
+.logo {
+    color: var(--general-light-text-color);
+    font-family: var(--sixtyfour-logo);
+}
+
+nav {
+    font-family: var(--montserrat-titre);
+}
+
+nav .searchbar {
     background-color: var(--searchbar-background);
 }
 
-nav #searchbar .icon {
+nav .searchbar .icon {
     color: var(--searchbar-icon);
 }
 
 footer {
     background-color: var(--footer-background);
-    color: var(--light-text-color);
+    color: var(--general-light-text-color);
+    font-family: var(--montserrat-titre);
 }
 
 body {
-    color: var(--dark-text-color);
+    color: var(--general-dark-text-color);
 }
 
-a {}
+#galeriechoix {
+    font-family: var(--silkscreen-galerie);
+}
+
+.galerie .titre {
+    font-family: var(--tourney-galerie-titre);
+}
+
+.galerie .desc {
+    font-family: var(--work-sans-sousnav-titreproj-desc);
+}
+
+#a-propos .titre {
+    font-family: var(--michroma-apropos-titre);
+}
+
+#a-propos .desc {
+    font-family: var(--jura-apropos-desc);
+}
 
 /******** format mobile ********/
 @media screen and (max-width: 767px) {
