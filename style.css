@@ -1,0 +1,137 @@
+/********************
+# Police et Couleur #
+********************/
+
+/* Polices */
+:root {
+    --montserrat-general: "Montserrat", sans-serif;
+    --silkscreen-acceuil-gal-btn: "Silkscreen", sans-serif;
+    --tourney-titre: "Tourney", sans-serif;
+}
+
+/* Couleurs globales */
+:root {
+    --general-dark-text-color: #000000;
+    --general-light-text-color: #FFFFFF;  
+
+    --general-dark-main-color: #090B7F;
+    --general-main-color: #0C4CA1;
+    --general-light-main-color: #69A3EB;
+    --general-accent-color: #499BC8;
+
+    --general-background-color: #C1F5FF;
+    --general-background-detail-color: #A1D8E3;
+}
+
+/* Couleurs accueil */
+:root {
+    --accueil-background: #E6E6E6;
+    --accueil-background-titre: #0C4CA1;
+    --accueil-background-parag: #182D59;
+
+    --accueil-background-commencer: #CFDFFF;
+    --accueil-background-commencer-hover: #8DB5FF;
+    --accueil-background-commencer-click: #305090;
+
+    --accueil-onglet-gal1: #ADC8FE;
+    --accueil-onglet-gal2: #BCB7ED;
+    --accueil-onglet-gal3: #B2D7D5;
+}
+
+/* Couleurs header */
+:root {
+    --header-background: #000000;
+    --header-text: #FFFFFF;
+    --header-burger: #FFFFFF;
+}
+
+/* Couleurs nav */
+:root {
+    --nav-separation: #CFDFFF;
+    --nav-searchbar: #FFFFFF2E;
+}
+
+/* Couleurs footer */
+:root {
+    --footer-background: #000000;
+    --footer-text: #FFFFFF;
+
+    --footer-tim-logo: #A1A1A1BD;
+    --footer-gal1-tim-logo: #98B0E0;
+    --footer-gal2-tim-logo: #A39FCA;
+    --footer-gal3-tim-logo: #12A3A5;
+
+    --footer-gal1-octogone: #499BC8;
+    --footer-gal2-octogone: #928DC1;
+    --footer-gal3-octogone: #91C5BE61;
+}
+
+/* Couleurs galeries */
+/* 1re */
+:root {
+    --gal1-background: #E6E6E6;
+    --gal1-background-presente: #D4E3FF;
+    --gal1-text: #1B437F;
+    
+    --gal1-filtre: #6A8ACB;
+    --gal1-filtre-ouvert: #6A8ACB80;
+    
+    --gal1-octogone1: #ADC8FE;
+    --gal1-octogone2: #7D98CD;
+}
+
+/* 2e */
+:root {
+    --gal2-background: #E6E6E6;
+    --gal2-background-presente: #C6C3E6;
+    --gal2-text: #5005B7;
+    
+    --gal2-filtre: #8B80FF;
+    --gal2-filtre-ouvert: #9A90FF80;
+    
+    --gal2-octogone1: #BCB7ED;
+    --gal2-octogone2: #9272C5;
+}
+
+/* 3e */
+:root {
+    --gal3-background: #E6E6E6;
+    --gal3-background-presente: #E0FFFB;
+    --gal3-text: #3B7D7E;
+    
+    --gal3-filtre: #12A3A5;
+    --gal3-filtre-ouvert: #12A3A580;
+    
+    --gal3-octogone1: #B2D7D5;
+    --gal3-octogone2: #74A7A4;
+}
+
+/******************
+# Styles généraux #
+******************/
+
+header {
+    background-color: var(--header-background);
+    color: var(--header-text);
+}
+
+footer {
+    background-color: var(--footer-background);
+    color: var(--footer-text);
+    font-family: var(--montserrat-general);
+}
+
+/******** format mobile ********/
+@media screen and (max-width: 767px) {
+    
+}
+
+/******** format tablette ********/
+@media screen and (min-width: 768px) {
+    
+}
+
+/******** format desktop ********/
+@media screen and (min-width: 992px) {
+    
+}
