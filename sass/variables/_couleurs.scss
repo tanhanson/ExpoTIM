@@ -1,0 +1,107 @@
+/* Couleurs globales */
+:root {
+  --general-dark-text-color: #000000;
+  --general-light-text-color: #ffffff;
+
+  --general-dark-main-color: #090b7f;
+  --general-main-color: #0c4ca1;
+  --general-light-main-color: #69a3eb;
+  --general-accent-color: #499bc8;
+
+  --general-background-color: #c1f5ff;
+  --general-background-detail-color: #a1d8e3;
+}
+
+/* Couleurs accueil */
+:root {
+  --accueil-background: #e6e6e6;
+  --accueil-background-titre: #0c4ca1;
+  --accueil-background-parag: #182d59;
+
+  --accueil-background-commencer: #cfdfff;
+  --accueil-background-commencer-hover: #8db5ff;
+  --accueil-background-commencer-click: #305090;
+
+  --accueil-onglet-gal1: #adc8fe;
+  --accueil-onglet-gal2: #bcb7ed;
+  --accueil-onglet-gal3: #b2d7d5;
+}
+
+/* Couleurs header */
+:root {
+  --header-separation: #cfdfff;
+  --header-background: #000000;
+  --header-text: #ffffff;
+  --header-burger: #ffffff;
+}
+
+/* Couleurs nav */
+:root {
+  --nav-separation: #cfdfff;
+  --nav-searchbar: #ffffff2e;
+}
+
+/* Couleurs footer */
+:root {
+  --footer-background: #000000;
+  --footer-text: #ffffff;
+
+  --footer-tim-logo: #a1a1a1bd;
+  --footer-gal1-tim-logo: #98b0e0;
+  --footer-gal2-tim-logo: #a39fca;
+  --footer-gal3-tim-logo: #12a3a5;
+
+  --footer-gal1-octogone: #499bc8;
+  --footer-gal2-octogone: #928dc1;
+  --footer-gal3-octogone: #91c5be61;
+}
+
+/* Couleurs galeries */
+/* Graphisme */
+:root {
+  --gal1-background: #e6e6e6;
+  --gal1-background-presente: #d4e3ff;
+  --gal1-text: #1b437f;
+
+  --gal1-proj: #6a8acb;
+  --gal1-filtre: #6a8acb;
+  --gal1-filtre-ouvert: #6a8acb80;
+
+  --gal1-octogone1: #adc8fe;
+  --gal1-octogone2: #7d98cd;
+
+  --gal1-background-carte: #6a8acb;
+}
+
+/* Arcade */
+:root {
+  --gal2-background: #e6e6e6;
+  --gal2-background-presente: #c6c3e6;
+  --gal2-text: #5005b7;
+  --gal2-equipe: #d6c6ec;
+
+  --gal2-proj: #8b80ff;
+  --gal2-filtre: #8b80ff;
+  --gal2-filtre-ouvert: #9a90ff80;
+
+  --gal2-octogone1: #bcb7ed;
+  --gal2-octogone2: #9272c5;
+
+  --gal2-background-carte: #b8b3f3;
+}
+
+/* Finissants */
+:root {
+  --gal3-background: #e6e6e6;
+  --gal3-background-presente: #e0fffb;
+  --gal3-text: #3b7d7e;
+
+  --gal3-proj: #12a3a5;
+  --gal3-filtre: #12a3a5;
+  --gal3-filtre-ouvert: #12a3a580;
+
+  --gal3-octogone1: #b2d7d5;
+  --gal3-octogone2: #74a7a4;
+
+  --gal3-background-carte: #4bdcde;
+}

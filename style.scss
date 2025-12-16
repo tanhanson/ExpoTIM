@@ -1,0 +1,24 @@
+/* Theme Name: TIMEnsemble
+Author: Hanson. Leyna, Constantin, Guillaume
+Description: Site Web de l'Expo TIM
+Version: 6.66
+*/
+
+@import "https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Tourney:ital,wght@0,100..900;1,100..900&display=swap";
+@import "sass/variables/couleurs";
+@import "sass/variables/polices";
+@import "sass/normalize/normalize";
+@import "sass/base/general";
+@import "sass/base/search";
+@import "sass/base/layout";
+@import "sass/base/accueil";
+@import "sass/base/single";
+@import "sass/base/galerie1";
+@import "sass/base/header";
+@import "sass/base/choixGalerie";
+@import "sass/base/footer";
+@import "sass/base/propos";
+@import "sass/composants/burger";
+@import "sass/composants/decoOctogones";
+@import "sass/composants/videoWrapper";
+@import "sass/composants/carte";

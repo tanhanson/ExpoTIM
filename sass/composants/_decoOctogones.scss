@@ -1,0 +1,137 @@
+/* Octogones de decoration */
+.gal1 {
+    .octo1 {
+        animation: octo-anim 28s infinite linear;
+        rotate: -5deg;
+        z-index: -5;
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        right: -28vw;
+        width: 400px;
+        height: 400px;
+        background-color: var(--gal1-octogone1);
+        clip-path: polygon(
+            32% 0%,
+            67% 0%,
+            100% 32%,
+            100% 67%,
+            67% 100%,
+            32% 100%,
+            0% 67%,
+            0% 32%
+        );
+    }
+
+    .sub-octo1 {
+        width: 350px;
+        height: 350px;
+        flex-basis: 350px;
+        background-color: var(--gal1-background);
+        clip-path: polygon(
+            32% 0%,
+            67% 0%,
+            100% 32%,
+            100% 67%,
+            67% 100%,
+            32% 100%,
+            0% 67%,
+            0% 32%
+        );
+    }
+
+    .octo2 {
+        animation: octo-anim 20s infinite linear reverse;
+        rotate: 10deg;
+        z-index: -5;
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: -180px;
+        position: relative;
+        width: 300px;
+        height: 300px;
+        background-color: var(--gal1-octogone1);
+        clip-path: polygon(
+            32% 0%,
+            67% 0%,
+            100% 32%,
+            100% 67%,
+            67% 100%,
+            32% 100%,
+            0% 67%,
+            0% 32%
+        );
+    }
+
+    .sub-octo2 {
+        width: 260px;
+        height: 260px;
+        flex-basis: 260px;
+        background-color: var(--gal1-background);
+        clip-path: polygon(
+            32% 0%,
+            67% 0%,
+            100% 32%,
+            100% 67%,
+            67% 100%,
+            32% 100%,
+            0% 67%,
+            0% 32%
+        );
+    }
+}
+
+@keyframes octo-anim {
+    0% {
+        rotate: 0deg;
+    }
+    100% {
+        rotate: 360deg;
+    }
+}
+
+/******** format mobile ********/
+@media screen and (max-width: 767px) {
+    .gal1 .octo2 {
+        left: -40vw;
+    }
+}
+
+/******** format tablette ********/
+@media screen and (min-width: 768px) {
+    .gal1 .octo2 {
+        left: -50vw;
+    }
+}
+
+/******** format desktop ********/
+@media screen and (min-width: 992px) {
+    .gal1 {
+        .octo1 {
+            width: 450px;
+            height: 450px;
+        }
+
+        .sub-octo1 {
+            width: 400px;
+            height: 400px;
+            flex-basis: 400px;
+        }
+
+        .octo2 {
+            left: -60vw;
+            width: 360px;
+            height: 360px;
+        }
+
+        .sub-octo2 {
+            width: 320px;
+            height: 320px;
+            flex-basis: 320px;
+        }
+    }
+}

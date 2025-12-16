@@ -1,0 +1,127 @@
+.choix-galeries{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    padding-bottom: 15rem;
+    
+
+
+    .titre-choix-gal{
+        margin-top: 2em;
+        text-align: center;
+        font-family: var(--montserrat-general);
+        font-size: 50px;
+        font-weight: 700;
+        color: #A1A1A1BD;
+        text-transform: uppercase;
+
+    }
+    .conteneur-bouton{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between  ;
+        align-items: center;
+        // display: flex;
+        // flex-direction: row;
+        // justify-content: space-between;
+        // align-items: center;
+        // height: 800px;
+
+        .bouton-gal{
+            display: block;
+            position: relative;
+            width: 300px;
+            text-decoration: none;
+            transition: transform 0.3s ease;
+            img{
+                display: block;
+                height: auto;
+                width: 100%;
+            }
+            span{
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%,-50%);
+                font-family: var(--tourney-titre);
+                font-size: 25px;
+
+            }
+            span.terre{
+                color: var(--gal1-text);
+            }
+            span.arcade{
+                color: var(--gal2-text);
+            }
+            span.finissant{
+                color: var(--gal3-text);
+            }
+        }
+
+        .bouton-gal:hover{
+            transform: scale(1.05);
+        }
+    }
+
+}  
+
+@media screen and (min-width: 768px) and (max-width: 992px) {
+    .choix-galeries{
+       
+        .titre-choix-gal{
+            font-size: 70px;
+            display: none;
+        }
+        .conteneur-bouton{
+            margin-top: 8em;
+            .bouton-gal{
+            
+                
+                width: 500px;
+                img{
+                
+                width: 100%;
+                }
+
+                span{
+                font-size: 35px;
+            }
+
+            }
+            
+        }
+    }
+}
+
+@media screen and (min-width: 992px){
+     .choix-galeries{
+       
+        .titre-choix-gal{
+            font-size: 70px;
+            display: none;
+        }
+        
+        .conteneur-bouton{
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            width: 100%;
+            margin-top: 8em;
+            .bouton-gal{
+                flex: 1 0 0;
+                width: 33%;
+
+                img{
+                    width: 100%;
+                }
+
+                span{
+                    font-size: 3cqw;
+                }
+            }
+        }
+    }
+}

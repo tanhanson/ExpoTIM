@@ -1,0 +1,103 @@
+
+/* Video Wrapper & Background Logic */
+.video-wrapper {
+    position: relative;
+    padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+    height: 0;
+    overflow: hidden;
+    background-color: #000; 
+
+    /* Universal Video Positioning */
+    video, 
+    iframe, 
+    .bg-video {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border: none;
+        z-index: 0; 
+    }
+
+    /* Specific Blur Style for Header Video */
+    .bg-video {
+        filter: blur(8px) brightness(0.7);
+        transform: scale(1.1); /* Scales up to hide blurred edges */
+    }
+
+    /* Text Overlay Container */
+    .video-content {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 10;
+        text-align: center;
+        width: 80%;
+    }
+
+    /* Typography */
+    .big-title {
+        font-family: var(--montserrat-general);
+        font-size: 4rem;
+        color: var(--general-light-text-color);
+        text-transform: uppercase;
+        margin-bottom: 1rem;
+        text-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    }
+
+    .subtitle {
+        font-family: var(--montserrat-general);
+        font-size: 1.5rem;
+        color: var(--general-light-text-color);
+        font-weight: 300;
+    }
+}
+
+/* Mobile Responsiveness */
+@media screen and (max-width: 767px) {
+    .video-wrapper {
+        .big-title {
+            font-size: 2.5rem;
+        }
+        .subtitle {
+            font-size: 1rem;
+        }
+    }
+}
+
+/* =========================================
+   BLURRED HEADER VIDEO STYLES (FIXED HEIGHT)
+   ========================================= */
+
+.video-wrapper.video-blurred-header {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    
+    /* CHANGEMENT CLÉ : On enlève le ratio 16:9 et on met une hauteur d'écran */
+    padding-bottom: 0; 
+    height: 100vh; /* Occupe 65% de la hauteur de l'écran (ajustez ce chiffre selon vos goûts) */
+    background-color: #000;
+}
+
+/* Les styles de la vidéo à l'intérieur restent les mêmes, 
+   mais s'adaptent maintenant à la nouvelle hauteur */
+.video-wrapper.video-blurred-header .bg-video {
+    /* filter et transform sont gérés par le bloc parent ou générique, 
+       mais on peut les rappeler ici pour être sûr */
+    filter: blur(8px) brightness(0.7);
+    transform: scale(1.1);
+    
+    /* Important pour centrer la vidéo si le ratio change */
+    object-position: center; 
+}
+
+/* Ajustement Mobile : Sur téléphone, on peut vouloir garder une hauteur différente */
+@media screen and (max-width: 767px) {
+    .video-wrapper.video-blurred-header {
+        height: 50vh; /* Plus petit sur mobile */
+    }
+}

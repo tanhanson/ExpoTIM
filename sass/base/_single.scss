@@ -1,0 +1,492 @@
+.single {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+  z-index: 0;
+  max-width: 100vw;
+  overflow: hidden;
+  min-height: 100vh;
+  box-sizing: border-box;
+
+  .titre {
+    font-family: "Tourney", sans-serif;
+    font-weight: 400;
+    font-size: 40px;
+    margin-top: 8rem;
+  }
+
+  .entete {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    margin-top: 2rem;
+
+    .un {
+      right: -25px;
+      top: 530px;
+      width: 80px;
+      height: 80px;
+      animation: rotate360 8s linear infinite;
+
+      .octogone_in {
+        width: 64px;
+        height: 64px;
+      }
+    }
+    .deux {
+      right: -25px;
+      top: 700px;
+      width: 100px;
+      height: 100px;
+      animation: rotate360 15s linear infinite;
+
+      .octogone_in {
+        width: 84px;
+        height: 84px;
+      }
+    }
+    .trois {
+      right: 42px;
+      top: 775px;
+      animation: rotate360 15s linear infinite;
+    }
+
+    .section-affiche {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+
+      .conteneur-affiche {
+        width: 300px;
+
+        img {
+          border-radius: 0.375em;
+          box-shadow: 1px 1px #000c;
+          filter: url(#shadow);
+        }
+      }
+      .conteneur-affiche.interactif {
+        display: grid;
+        grid-template-areas: "pile";
+        cursor: pointer;
+        perspective: 1000px;
+        img {
+          grid-area: pile;
+          width: 100%;
+          height: auto;
+          transition: all 0.6s cubic-bezier(0.25, 0.8, 0.25, 1);
+          backface-visibility: hidden;
+          border-radius: 0.375em;
+          box-shadow: 1px 1px #000c;
+          filter: url(#shadow);
+        }
+
+        .img-1 {
+          z-index: 10;
+          transform: translateX(0) translateY(0) rotate(0deg);
+        }
+
+        .img-2 {
+          z-index: 5;
+          transform: translateX(15px) translateY(15px) rotate(3deg);
+          filter: brightness(0.7) url(#shadow);
+        }
+
+        &.swapped {
+          .img-1 {
+            z-index: 5;
+            transform: translateX(15px) translateY(15px) rotate(3deg);
+            filter: brightness(0.7) url(#shadow);
+          }
+
+          .img-2 {
+            z-index: 10;
+            transform: translateX(0) translateY(0) rotate(0deg);
+            filter: brightness(1) url(#shadow);
+          }
+        }
+      }
+
+      .equipe {
+        font-family: "Montserrat", sans-serif;
+        font-weight: 600;
+        font-size: 20px;
+        text-align: center;
+        width: 80%;
+        margin-top: 2rem;
+      }
+
+      .lien_projet {
+        text-decoration: none;
+        font-family: var(--tourney-titre);
+        margin-top: 1rem;
+        font-size: 1.5rem;
+        color: var(--gal3-proj);
+      }
+    }
+
+    .section-desc {
+      display: flex;
+      justify-content: center;
+      width: 80%;
+      margin-top: 3rem;
+
+      .titre-desc {
+        font-family: "Tourney", sans-serif;
+        font-weight: 400;
+        font-size: 40px;
+        display: none;
+        text-align: center;
+      }
+      .texte-desc {
+        font-family: "Montserrat", sans-serif;
+        font-weight: 400;
+        font-size: 16px;
+        margin-top: 2rem;
+        min-height: 20rem;
+        width: 70%;
+      }
+    }
+  }
+
+  .section-image {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    .conteneur-image {
+      width: 70%;
+    }
+    .cinq {
+      display: none;
+    }
+  }
+
+  .section-video {
+    width: 100%;
+    margin-top: 5rem;
+    margin-bottom: 10rem;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .video-container {
+      width: 100%;
+      max-width: 1200px;
+      aspect-ratio: 16 / 9;
+      position: relative;
+      background: #000;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+
+      iframe {
+        width: 100%;
+        height: 100%;
+        display: block;
+        border: 0;
+      }
+    }
+
+    .quatre,
+    .cinq {
+      display: none;
+      position: absolute;
+      z-index: -1;
+    }
+  }
+
+  .conteneur-image,
+  .conteneur-affiche {
+    img {
+      height: 100%;
+      width: 100%;
+    }
+  }
+
+  @media screen and (min-width: 768px) {
+    .titre {
+      margin-top: 10rem;
+    }
+    .section-image {
+      .conteneur-image {
+        width: 60%;
+      }
+    }
+
+    .entete {
+      .section-affiche {
+        .equipe {
+          margin-top: 2rem;
+        }
+      }
+      .section-desc {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+      .un {
+        right: -25px;
+        top: 480px;
+        width: 140px;
+        height: 140px;
+        animation: rotate360 8s linear infinite;
+
+        .octogone_in {
+          width: 124px;
+          height: 124px;
+        }
+      }
+      .deux {
+        right: -25px;
+        top: 720px;
+        width: 160px;
+        height: 160px;
+        animation: rotate360 15s linear infinite;
+
+        .octogone_in {
+          width: 144px;
+          height: 144px;
+        }
+      }
+      .trois {
+        right: 80px;
+        top: 850px;
+        width: 100px;
+        height: 100px;
+        animation: rotate360 15s linear infinite;
+        .octogone_in {
+          width: 84px;
+          height: 84px;
+        }
+      }
+    }
+    .section-image {
+      margin-top: 4rem;
+      .quatre {
+        left: -100px;
+        top: 60px;
+        width: 400px;
+        height: 400px;
+        display: initial;
+        animation: rotate360 20s linear infinite;
+
+        .octogone_in {
+          top: 16px;
+          left: 16px;
+          width: 368px;
+          height: 368px;
+        }
+      }
+    }
+    .section-video {
+      .video-container {
+        width: 90%;
+      }
+
+      .cinq {
+        right: -50px;
+        top: -40px;
+        width: 300px;
+        height: 300px;
+        display: initial;
+        animation: rotate360 8s linear infinite;
+
+        .octogone_in {
+          top: 12px;
+          left: 12px;
+          width: 276px;
+          height: 276px;
+        }
+      }
+    }
+  }
+
+  @media screen and (min-width: 992px) {
+    .titre {
+      display: none;
+    }
+    .entete {
+      flex-direction: row;
+      align-content: center;
+      margin-top: 10rem;
+      .section-affiche {
+        width: 30%;
+
+        .equipe {
+          font-size: 25px;
+        }
+      }
+      .section-desc {
+        margin: 0;
+        margin-left: 1rem;
+        width: 30%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        .titre-desc {
+          display: initial;
+        }
+      }
+
+      .un {
+        right: -80px;
+        top: 30px;
+        width: 250px;
+        height: 250px;
+        animation: rotate360 8s linear infinite;
+
+        .octogone_in {
+          width: 234px;
+          height: 234px;
+        }
+      }
+      .deux {
+        left: -80px;
+        top: 30px;
+        width: 450px;
+        height: 450px;
+        animation: rotate360 8s linear infinite;
+
+        .octogone_in {
+          top: 20px;
+          left: 20px;
+          width: 410px;
+          height: 410px;
+        }
+      }
+      .trois {
+        left: 0px;
+        top: 100px;
+        width: 300px;
+        height: 300px;
+        animation: rotate360 8s linear infinite;
+        .octogone_in {
+          width: 284px;
+          height: 284px;
+        }
+      }
+    }
+    .section-image {
+      .conteneur-image {
+        width: 40%;
+      }
+      .quatre {
+        width: 450px;
+        height: 450px;
+        top: 30px;
+        right: 200px;
+        display: initial;
+        animation: rotate360 8s linear infinite;
+        .octogone_in {
+          top: 16px;
+          left: 16px;
+          width: 418px;
+          height: 418px;
+        }
+      }
+    }
+    .section-video {
+      .video-container {
+        width: 70%;
+      }
+    }
+  }
+}
+
+main.terre {
+  background-color: #d4e3ff;
+  .titre-desc,
+  .titre {
+    color: #1b437f;
+  }
+  .octogone_out {
+    background-color: #abc6fc;
+
+    .octogone_in {
+      background-color: #d4e3ff;
+    }
+  }
+  .section-affiche {
+    .equipe {
+      width: 2px;
+      color: var(--gal1-background-presente);
+      background-color: var(--gal1-proj);
+      border-radius: 1rem;
+      padding: 1rem;
+    }
+  }
+
+  .section-video {
+    display: none;
+  }
+}
+
+main.arcade {
+  background-color: #c6c3e6;
+  .titre-desc,
+  .titre {
+    color: #5005b7;
+  }
+  .octogone_out {
+    background-color: #b1ace0;
+    .octogone_in {
+      background-color: #c6c3e6;
+    }
+  }
+  .section-affiche {
+    .equipe {
+      color: var(--gal2-background-presente);
+      background-color: var(--gal2-proj);
+      border-radius: 1rem;
+      padding: 1rem;
+    }
+  }
+}
+main.finissant {
+  background-color: #e0fffb;
+  .section-desc {
+    padding-bottom: 5rem;
+  }
+  .titre-desc,
+  .titre {
+    color: #105253;
+  }
+
+  .octogone_out {
+    background-color: #85aeaf80;
+
+    .octogone_in {
+      background-color: #e0fffb;
+    }
+  }
+  .section-affiche {
+    .equipe {
+      color: var(--gal3-text);
+      background-color: var(--gal3-proj);
+      border-radius: 1rem;
+      padding: 1rem;
+    }
+
+    .section-video {
+      display: none;
+    }
+  }
+  @media screen and (min-width: 768px) {
+    .deux {
+      display: none;
+    }
+  }
+}
